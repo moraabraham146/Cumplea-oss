@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Feliz Cumpleaños Eladio Mora!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Montserrat:wght@300&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="stars"></div>
+    <div id="stars2"></div>
+    <div id="stars3"></div>
+
+    <main class="content">
+        <section class="hero">
+            <h1 class="glow">ELADIO MORA</h1>
+            <p class="subtitle">El centro de nuestro universo</p>
+            <div class="planet"></div>
+        </section>
+
+        <section class="message-card">
+            <h2>18 de Febrero</h2>
+            <p>Papá, gracias por guiarnos con tu luz como la estrella más brillante. ¡Feliz Cumpleaños!</p>
+            <span class="year-badge">2026</span>
+        </section>
+    </main>
+
+    <script>
+        // Un pequeño toque interactivo: el planeta sigue ligeramente al mouse
+        const planet = document.querySelector('.planet');
+        document.addEventListener('mousemove', (e) => {
+            let x = (window.innerWidth / 2 - e.pageX) / 20;
+            let y = (window.innerHeight / 2 - e.pageY) / 20;
+            planet.style.transform = `rotateX(${y}deg) rotateY(${x}deg)`;
+        });
+    </script>
+</body>
+</html>
